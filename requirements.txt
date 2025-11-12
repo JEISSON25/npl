@@ -1,0 +1,7 @@
+Flask==2.2.5
+easyocr==1.6.2
+torch   # instalar lo que pip recomiende; si quieres GPU sigue la página de PyTorch
+numpy==2.3.4
+faker==18.3.0
+opencv-python==4.8.1.78
+regex==2025.11.3

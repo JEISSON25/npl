@@ -1,0 +1,21 @@
+name: ocrenv
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - flask
+  - easyocr
+  - pillow
+  - numpy
+  - faker
+  - opencv
+  - regex
+  - scikit-image
+  - pytorch
+  - torchvision
+  # pip packages if needed (kept empty but can add extras)
+  - pip:
+      - torchvision

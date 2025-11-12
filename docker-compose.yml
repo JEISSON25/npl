@@ -1,0 +1,14 @@
+version: "3.8"
+services:
+  web:
+    build: .
+    container_name: receipts_ocr
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./uploads:/app/uploads        # subir imágenes desde host
+      - ./data:/app/data              # datos sintéticos / outputs
+      - ./static:/app/static          # frontend
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
